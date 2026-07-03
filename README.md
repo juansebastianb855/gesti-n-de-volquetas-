@@ -1,2 +1,2 @@
-# Gestiónn-de-volquetas-
+# Gestión-de-volquetas-
 requerimientos
